@@ -124,6 +124,6 @@ Updated status: Working
 
 ## Author
 
-**Lalatendu Biswal**
+**Pranshul Nainwal**
 B.Tech — Artificial Intelligence & Data Science, CGC University, Mohali
-[GitHub](https://github.com/Lalatendu2004Biswal) | [LinkedIn](https://linkedin.com/in/lalatendu-biswal) | [LeetCode](https://leetcode.com)
+[GitHub](https://github.com/pranshulnainwal) | [LinkedIn](https://www.linkedin.com/in/pranshul-nainwal-819477348/) |  
